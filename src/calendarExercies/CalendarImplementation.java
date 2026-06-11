@@ -15,5 +15,6 @@ public class CalendarImplementation {
         cal.add(Calendar.MONTH,-10);
         System.out.println(cal.getTime());
         System.out.println(name.getClass());
+        System.out.println(cal.getClass());
     }
 }
